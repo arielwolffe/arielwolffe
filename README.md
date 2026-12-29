@@ -1,3 +1,4 @@
+<img src="./banner.svg" alt="Ariel Wolffe, product engineering and applied AI" width="100%">
 
 ## Hi, I'm Ariel 👋🏾
 
