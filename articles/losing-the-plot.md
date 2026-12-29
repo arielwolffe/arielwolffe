@@ -1,4 +1,5 @@
-# How I stop AI agents losing the plot: my spec-driven flow
+![How I stop AI agents losing the plot](./assets/losing-the-plot-banner.svg)
+
 
 ## The problem
 
