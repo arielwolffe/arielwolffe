@@ -1,7 +1,5 @@
 # How I stop AI agents losing the plot: my spec-driven flow
 
-_Draft._
-
 ## The problem
 
 Give a coding agent a vague task and it will finish it. That's the problem.
@@ -51,20 +49,33 @@ it from there.
 a 21-file change, it's seven files, and I can still reasonably digest what
 went in.
 
-Then there were the smaller ones, each of which became a line in
-[`AGENTS.md`](https://github.com/arielwolffe/groundwork-skills/blob/main/AGENTS.md#3-keeping-docs-true):
+Then there were smaller problems. Each one is now a rule in
+[`AGENTS.md`](https://github.com/arielwolffe/groundwork-skills/blob/main/AGENTS.md):
 
-- New work copied the nearest file, legacy patterns included.
-- Docs had relative or guessed dates, and paths to files that didn't exist.
-- A check "passed" having checked zero files.
-- Tasks created helpers that nothing called. Now there are "no unconsumed
-  units": anything a task creates gets its first caller in the same task.
-- The agent created a new feature folder for something an existing feature
-  already owned.
-- I made the same correction session after session. Corrections worth
-  keeping now go in "Rules learned" in
-  [`AGENTS.md`](https://github.com/arielwolffe/groundwork-skills/blob/main/AGENTS.md#project-conventions), so the next session starts
-  with them.
+- **Copying the nearest file.** Asked to add something, the agent found the
+  closest-looking existing code and copied it, including patterns we'd since
+  moved away from. Now the Project conventions section names the code to
+  copy, and the legacy code not to.
+- **Docs that weren't true.** The agent wrote "today" instead of a date, or
+  guessed one, and named files that didn't exist. The next session trusted
+  those docs and was misled. Now every date comes from `date +%F`, and every
+  file a doc names must exist or be marked `_(planned)_`.
+- **Checks that checked nothing.** A test run reported a pass because its
+  filter matched no tests at all, and the agent took that as success. Now it
+  has to confirm a check actually ran against something before it reports a
+  pass.
+- **Code that nothing used.** A task added a helper "for a later task", and
+  the later task did something else. Now there are "no unconsumed units":
+  anything a task creates gets its first caller in the same task, or in a
+  named next one.
+- **Two docs for one feature.** Asked to extend a feature, the agent started
+  a new docs folder instead of updating the existing one, so the same
+  behaviour was described in two places. Now it searches the existing docs
+  first, and asks if it can't tell which feature something belongs to.
+- **The same correction, every session.** Each new session started from
+  scratch, so I corrected the same mistakes again and again. Now corrections
+  worth keeping go in "Rules learned" in
+  [`AGENTS.md`](https://github.com/arielwolffe/groundwork-skills/blob/main/AGENTS.md#project-conventions), so every session starts with them.
 
 ## Three small docs per feature
 
