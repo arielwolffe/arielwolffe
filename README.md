@@ -10,8 +10,8 @@ Tech Lead · Applied AI & Product Engineering · Always tinkering with something
 - 🎤 Storytelling, speaking and mentoring
 
 ### ✍🏾 Writing
-- Coming soon: how I keep AI agents on track
-- Coming soon: a family calendar with goose
+- How I keep AI agents on track
+- A family calendar with goose
 
 ### 🛠 Side quests
 - **[Neighbourhood Munchies](https://neighbourhoodmunchies.com)**: food delivery for Trinidad and Tobago. I built it, and I still look after it.
