@@ -11,7 +11,7 @@ Tech Lead · Applied AI & Product Engineering · Always tinkering with something
 
 ### ✍🏾 Writing
 - [How I stop AI agents losing the plot: my spec-driven flow](articles/losing-the-plot.md), with the toolkit in [groundwork-skills](https://github.com/arielwolffe/groundwork-skills)
-- A family calendar with goose
+- A family calendar with goose (coming soon)
 
 ### 🛠 Side quests
 - **[Neighbourhood Munchies](https://neighbourhoodmunchies.com)**: food delivery for Trinidad and Tobago. I built it, and I still look after it.
