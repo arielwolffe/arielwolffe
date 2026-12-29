@@ -1,8 +1,9 @@
 <img src="./banner.svg" alt="Ariel Wolffe, product engineering and applied AI" width="100%">
 
-## Hi, I'm Ariel 👋
+## Hi, I'm Ariel 👋🏾
 
-Senior mobile engineer in London, leading a small team. I'm always tinkering with something, and this is where it ends up.
+Tech Lead · Applied AI & Product Engineering
+Always tinkering with something, and this is where it ends up.
 
 ### 🌺 What I'm into
 - 🤖 Exploring agentic AI: spec-driven workflows, AGENTS.md and goose
