@@ -10,7 +10,7 @@ Tech Lead · Applied AI & Product Engineering · Always tinkering with something
 - 🎤 Storytelling, speaking and mentoring
 
 ### ✍🏾 Writing
-- [How I keep AI agents on track](https://github.com/arielwolffe/groundwork-skills)
+- [How I stop AI agents losing the plot: my spec-driven flow](articles/losing-the-plot.md), with the toolkit in [groundwork-skills](https://github.com/arielwolffe/groundwork-skills)
 - A family calendar with goose
 
 ### 🛠 Side quests
