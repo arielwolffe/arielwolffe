@@ -1,11 +1,17 @@
-## Hi, I'm Ariel 👋🏾
+<img src="./banner.svg" alt="Ariel Wolffe, product engineering and applied AI" width="100%">
 
-Senior software engineer based in London.
+I'm always tinkering with something, and this is where it ends up.
 
-- 🤖 Exploring agentic AI: spec-driven workflows, AGENTS.md, goose
-- 📱 Building web and mobile apps and products
-- 🎤 Storytelling, speaking and mentoring
+### 🌺 Now
+- Exploring agentic AI: spec-driven workflows, AGENTS.md and goose
+- Building **Yes, Maybe** for iOS
 
-### Writing
-- How I keep AI agents on track
-- A family calendar with goose
+### 🛠 Side quests, shipped and shipping
+- **[Neighbourhood Munchies](https://neighbourhoodmunchies.com)**: food delivery for Trinidad and Tobago. I built it, and I still look after it.
+- **Yes, Maybe**: keep your maybes, decide closer to the time.
+- **StoryNation**: my first big idea, back for a second go.
+
+### ✍🏾 The stories behind the builds
+Writing on how I work with AI agents is coming soon.
+
+[arielwolffe.com](https://arielwolffe.com) · [LinkedIn](https://www.linkedin.com/in/ariel-wolffe)
