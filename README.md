@@ -2,8 +2,7 @@
 
 ## Hi, I'm Ariel 👋🏾
 
-Tech Lead · Applied AI & Product Engineering
-Always tinkering with something, and this is where it ends up.
+Tech Lead · Applied AI & Product Engineering · Always tinkering with something
 
 ### 🌺 What I'm into
 - 🤖 Exploring agentic AI: spec-driven workflows, AGENTS.md and goose
